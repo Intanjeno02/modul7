@@ -1,5 +1,10 @@
 public class App {
     public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+        Karakter mage1 = new Mage();
+
+        mage1.serang();
+        mage1.serang("ajnjdnjsn");
+
+        ((Mage) mage1).serang("20");
     }
 }
